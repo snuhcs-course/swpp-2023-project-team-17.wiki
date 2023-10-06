@@ -21,7 +21,7 @@
 ## Implementation Details
 
 ### API
-
+![API]("https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/a7e00b7d-7452-4a24-9f04-194b02680871")
 ### External libraries
 
 * android.location
