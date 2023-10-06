@@ -44,7 +44,7 @@ I can allow the application to verify and store my location during class
 so that I can obtain a record of my class participation
 ```
 2. 
-``python
+```python
 As a student who would like to ask questions whenever, 
 I can ask a question to ChatGPT on the Q&A channel and get correction from the professor,
 so that I may get a swift and accurate answer to my questions. 
