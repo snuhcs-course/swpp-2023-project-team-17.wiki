@@ -27,7 +27,7 @@ The primary purpose of Go-class is to assist students who struggle with remember
 | Success end | Class participation is recorded and can be sent to professor |
 | Failure end | Class participation in not recorded or cannot be sent to professor |
 | Main Success Scenario | 1. Student joins a class<br>2. System collects location data during class hours<br>3. After class, system determines attendance status<br>4. System sends silent notification to user that attendance has been recorded<br>5. User enters the app and goes to the class page, then to the attendance history page<br>6. User checks the recorded data and clicks ‘send’<br>7. System sends the data to the professor<br>8. Professor is able to view the student’s attendance data |
-| Extensions(error scenario) | 1a. Student fails to join a class<br>1a.1 Student entered the wrong code<br>1a.2 Student receives a failure message and tries again<br>2a. System is unable to collect location data<br>2a.1 Bluetooth or GPS is turned off<br>2a.2 System prompts the student to turn them on<br>4a. Notification is not received by the user<br>4a.1 User manually checks the app for attendance updates<br>6a. User cannot access the recorded data<br>6a.1 System prompts a refresh or check later message<br>6b. User cannot send the recorded data<br>6b.1 System prompts an error message and suggests trying again later |
+| Extensions(error scenario) | &nbsp; 1a. Student fails to join a class<br>1a.1 Student entered the wrong code<br>1a.2 Student receives a failure message and tries again<br>2a. System is unable to collect location data<br>2a.1 Bluetooth or GPS is turned off<br>2a.2 System prompts the student to turn them on<br>4a. Notification is not received by the user<br>4a.1 User manually checks the app for attendance updates<br>6a. User cannot access the recorded data<br>6a.1 System prompts a refresh or check later message<br>6b. User cannot send the recorded data<br>6b.1 System prompts an error message and suggests trying again later |
 | Variations(alternative scenarios) | 5. User gets a vibration alert along with a silent notification |
 2.
 | Goal | Student wants to ask a question at midnight. | 
@@ -125,7 +125,4 @@ The primary purpose of Go-class is to assist students who struggle with remember
 **Then** the professor employs ChatGPT to answer on their behalf, ensuring students receive timely responses
 
 ## User Interface Requirements
-
-
-
-
+![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/99602080-557e-4346-8906-a57b87781827)
