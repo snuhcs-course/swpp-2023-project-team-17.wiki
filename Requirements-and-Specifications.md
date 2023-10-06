@@ -3,7 +3,9 @@
 
 ## Project Abstract
 Traditionally, class attendance was conducted by professors verbally calling out the names of students. However, recently, with the introduction of the electronic attendance system, it has now become the responsibility of students to check their own attendance. Regrettably, many students often struggle with remembering to mark their attendance in such a system.
+
 To address this, we propose **Go-Class**, an app with an automatic attendance check system utilizing methods such as GPS, BLE beacons, and IMUs. Unlike other solutions such as sending notifications, which may introduce various inconveniences (e.g., unnoticed notifications, noise issues), our solution records the duration of time a student stays in a classroom, allowing them to verify their attendance. It also ensures full attendance as any departure during class time becomes evident.
+
 In addition, to encourage not only attendance but also participation in class, our application contains features that could assist with in-class activities. Class participants (both students and professors) will be able to use group chat features to actively engage in QnA and facilitate team activities more conveniently.
 
 ## Customer
