@@ -38,7 +38,7 @@ For integration testing, Espresso will be used. The purpose of integration testi
 
 ### User Stories for User Acceptance Test
 1. 
-```python
+```java
 As a student who often forgets to check in for attendance,
 I can allow the application to verify and store my location during class
 so that I can obtain a record of my class participation
