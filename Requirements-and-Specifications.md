@@ -69,7 +69,7 @@ The primary purpose of Go-class is to assist students who struggle with remember
 | Success end | Professor’s announcement chat is sent |
 | Failure end | Professor’s announcement chat fails to be sent |
 | Main Success Scenario | 1. Professor enters class<br>2. Professor enters chat channel for class announcement<br>3. Professor chats announcements and sends|
-| Extensions(error scenario) | 1a. System doesn't show the class list properly<br>&nbsp;&nbsp;1a.1. Professor refreshes the screen or restarts the app<br>2a. Chat channel for class announcements is not visible or accessible<br>&nbsp;&nbsp;2a.1. Professor refreshes or restart the app<br>3a. Chat is not sent due to system error or connectivity issues<br>&nbsp;&nbsp;3a.1. Professor receives an error notification<br>&nbsp&nbsp3a.2. Professor tries sending the message again after some time or after checking the internet connection|
+| Extensions(error scenario) | 1a. System doesn't show the class list properly<br>&nbsp;&nbsp;1a.1. Professor refreshes the screen or restarts the app<br>2a. Chat channel for class announcements is not visible or accessible<br>&nbsp;&nbsp;2a.1. Professor refreshes or restart the app<br>3a. Chat is not sent due to system error or connectivity issues<br>&nbsp;&nbsp;3a.1. Professor receives an error notification<br>&nbsp;&nbsp;3a.2. Professor tries sending the message again after some time or after checking the internet connection|
 | Variations(alternative scenarios) | 1. Professor enters another class<br>2. Professor enters Q&A chat channels|
 5.
 | Goal | Professor wants to set up ChatGpt to answer questions when unavailable | 
