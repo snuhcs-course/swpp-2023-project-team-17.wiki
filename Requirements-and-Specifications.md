@@ -1,0 +1,131 @@
+
+# Go-Class: Automatic Attendance Check App
+
+## Project Abstract
+Traditionally, class attendance was conducted by professors verbally calling out the names of students. However, recently, with the introduction of the electronic attendance system, it has now become the responsibility of students to check their own attendance. Regrettably, many students often struggle with remembering to mark their attendance in such a system.
+To address this, we propose **Go-Class**, an app with an automatic attendance check system utilizing methods such as GPS, BLE beacons, and IMUs. Unlike other solutions such as sending notifications, which may introduce various inconveniences (e.g., unnoticed notifications, noise issues), our solution records the duration of time a student stays in a classroom, allowing them to verify their attendance. It also ensures full attendance as any departure during class time becomes evident.
+In addition, to encourage not only attendance but also participation in class, our application contains features that could assist with in-class activities. Class participants (both students and professors) will be able to use group chat features to actively engage in QnA and facilitate team activities more conveniently.
+
+## Customer
+- Students with trouble remembering to take electronic attendance
+- Professor wishing to communicate with students more effectively
+- Generally, all university class participants (i.e. instructors, TAs, students), especially those taking classes with an attendance check system.
+
+
+## Competitive Landscape
+The primary purpose of Go-class is to assist students who struggle with remembering to take electronic attendance, rather than being solely focused on attendance checking. Go-class primarily serves as a means to provide evidence that students were present in class. Currently, there are no such applications like ours, therefore we do not have a competitor.
+
+## Functional Requirements
+### Use cases
+1.
+| Goal | Student wants to prove their attendance when forgetting to check electronic attendance | 
+|:------|:------|
+| Primary actor | Student |
+| Scope | Attendance system |
+| Level | User |
+| Precondition | The last login to the app was with a student account |
+| Success end | Class participation is recorded and can be sent to professor |
+| Failure end | Class participation in not recorded or cannot be sent to professor |
+| Main Success Scenario | 1. Student joins a class<br>2. System collects location data during class hours<br>3. After class, system determines attendance status<br>4. System sends silent notification to user that attendance has been recorded<br>5. User enters the app and goes to the class page, then to the attendance history page<br>6. User checks the recorded data and clicks ‘send’<br>7. System sends the data to the professor<br>8. Professor is able to view the student’s attendance data |
+| Extensions(error scenario) | 1a. Student fails to join a class<br>1a.1 Student entered the wrong code<br>1a.2 Student receives a failure message and tries again<br>2a. System is unable to collect location data<br>2a.1 Bluetooth or GPS is turned off<br>2a.2 System prompts the student to turn them on<br>4a. Notification is not received by the user<br>4a.1 User manually checks the app for attendance updates<br>6a. User cannot access the recorded data<br>6a.1 System prompts a refresh or check later message<br>6b. User cannot send the recorded data<br>6b.1 System prompts an error message and suggests trying again later |
+| Variations(alternative scenarios) | 5. User gets a vibration alert along with a silent notification |
+2.
+| Goal | Student wants to ask a question at midnight. | 
+|:------|:------|
+| Primary actor | Student |
+| Scope | Chatting system |
+| Level | User |
+| Precondition | User has joined the class in the app |
+| Success end | User gets an answer from ChatGPT. |
+| Failure end | User fails to get an answer from ChatGPT. |
+| Main Success Scenario | 1. User asks a question in the Q&A channel<br>2. System checks the time and finds the current time to be within the time the professor has set as off-hours<br>3. System takes the student’s question and asks ChatGPT<br>4. System receives the answer from ChatGPT<br>5. System posts the answer to the Q&A channel |
+| Extensions(error scenario) | 3a. System fails to connect to the internet<br>3a.1 User is prompted with an error message suggesting to check their internet connection<br>3b. System fails to connect to ChatGPT server<br>3b.1 User is informed of a technical issue and is advised to try again later<br>4a. ChatGPT gives wrong information<br>4a.1 Professor corrects wrong information during available time |
+| Variations(alternative scenarios) | 1. User utilizes voice command or speech-to-text feature to ask the question<br>2. System determines off-hours based on the user's local time zone<br>5. The answer from ChatGPT is stored temporarily for the professor to review and modify if necessary when they're next online<br>6. If the student is satisfied with the answer, they can give feedback or mark it as "helpful", which can be used for further training of the ChatGPT |
+3.
+| Goal | Professor wishes to enhance student participation (i.e. having active Q&A sessions) | 
+|:------|:------|
+| Primary actor | Professor |
+| Scope | Chatting system |
+| Level | User |
+| Precondition | Professor has created the class in the app |
+| Success end | Students ask questions freely through the Q&A channel |
+| Failure end | Students are unable to ask questions conveniently through the Q&A channel |
+| Main Success Scenario | 1. Professor joins the class room<br>2. Student ask a question in the chatting room<br>3. Professor provides feedback or gives additional information when needed |
+| Extensions(error scenario) | 1a. Professor faces issues joining into the classroom chat<br>1a.1. System prompts for re-join<br>3a. Professor is unable to provide feedback due to system errors<br>3a.1. System prompts an error message, and the professor is advised to try again later |
+| Variations(alternative scenarios) | 1. Professor uses multimedia, such as videos or images, to initiate discussions |
+4.
+| Goal | Professor wishes to give new class announcements to students using the chat channel | 
+|:------|:------|
+| Primary actor | Professor |
+| Scope | Chatting system |
+| Level | User |
+| Precondition | Professor is at the class list screen |
+| Success end | Professor’s announcement chat is sent |
+| Failure end | Professor’s announcement chat fails to be sent |
+| Main Success Scenario | 1. Professor enters class<br>2. Professor enters chat channel for class announcement<br>3. Professor chats announcements and sends|
+| Extensions(error scenario) | 1a. System doesn't show the class list properly<br>1a.1. Professor refreshes the screen or restarts the app<br>2a. Chat channel for class announcements is not visible or accessible<br>2a.1. Professor refreshes or restart the app<br>3a. Chat is not sent due to system error or connectivity issues<br>3a.1. Professor receives an error notification<br>3a.2. Professor tries sending the message again after some time or after checking the internet connection|
+| Variations(alternative scenarios) | 1. Professor enters another class<br>2. Professor enters Q&A chat channels|
+5.
+| Goal | Professor wants to set up ChatGpt to answer questions when unavailable | 
+|:------|:------|
+| Primary actor | Professor |
+| Scope | Chatting system |
+| Level | User |
+| Precondition | The professor is logged in |
+| Success end | Professor sets unavailable times |
+| Failure end | Professor fails to set unavailable times |
+| Main Success Scenario | 1. Professor enters account<br>2. Professor enters profile page<br>3. Professor sets unavailable times |
+| Extensions(error scenario) | 3a. System fails to save the unavailable times set by the professor<br>3a.1. Professor tries setting the time again after some time or checks the internet connection<br>3b. System fails to connect to the ChatGPT server when trying to activate it<br>3b.1. Professor receives an error notification<br>3b.2. Professor may try again later<br>3c. Time zone is not applied correctly, leading to ChatGPT activating at wrong times<br>3c.1. Professor readjusts the time settings or selects the appropriate time zone |
+| Variations(alternative scenarios) | 3. Professor sets a recurrent unavailability schedule (e.g., every Monday from 2 pm to 4 pm)<br>3. Instead of specific times, professor sets up ChatGPT based on conditions like "when I am in a meeting" linked with their calendar<br>3. Professor receives a summary or notification of all the questions answered by ChatGPT during their unavailability<br>3. Professor can set specialized responses or FAQ for ChatGpt to use, based on the course material |
+### User Stories
+1. **As a** student who often forgets to check in for attendance,  
+**I can** allow the application to verify and store my location during class  
+**so that** I can obtain a record of my class participation
+
+2. **As a** student who would like to ask questions whenever,  
+**I can** ask a question to ChatGPT on the Q&A channel and get correction from the professor,  
+**so that** I may get a swift and accurate answer to my questions. 
+
+3. **As a** professor who wishes to engage with students during class,  
+**I can** utilize a chatting channel to receive questions,  
+**so that** I can address students’ concerns in real-time
+
+4. **As a** professor who wishes to make new announcements or sudden changes,  
+**I can** utilize a chat channel to notify at any time,  
+**so that** students are always updated and informed promptly.
+
+5. **As a** professor who wishes to rest during my off-hours,  
+**I can let** chatGPT answer students' questions in those hours,  
+**so that** students may receive the answers to their questions even when I am not available.
+
+### User Acceptance Criteria
+1. **Scenario**: Students’ location information should be recorded during class and can be sent to professor  
+**Given** I am a student attending a class that uses electronic attendance,  
+**When** I have realized that they have forgot to take the electronic attendance after class,  
+**Then** my class participation is recorded based on location information and can be sent to the professor.
+
+2. **Scenario**: Students should be able to ask a question whenever.
+**Given** I am a student attending a class and often want to ask a question,  
+**When** I would like to ask a question during the holiday,  
+**Then** I can ask a question to ChatGPT on the Q&A channel and get corrections from the professor on weekdays.
+
+3. **Scenario**: Student participation should be enhanced through a Q&A session  
+**Given** that a professor is conducting a class with students and observes limited student engagement,  
+**When** the professor decides to hold a Q&A session using a chat channel,  
+**Then** the class becomes more interactive and productive, leading to increased student participation
+
+4. **Scenario**: Announcements should be able to be made through a chatting channel  
+**Given** that I am a professor of a university class,  
+**When** I have new announcements of sudden changes to make,  
+**Then** I can utilize a chat channel to notify the students at any time.
+
+5. **Scenario**: Using ChatGPT to answer student’s questions during unavailability  
+**Given** that students have posed questions and the professor is unavailable due to a day off or personal reasons,  
+**When** the need arises for timely responses to student inquiries,  
+**Then** the professor employs ChatGPT to answer on their behalf, ensuring students receive timely responses
+
+## User Interface Requirements
+
+
+
+
