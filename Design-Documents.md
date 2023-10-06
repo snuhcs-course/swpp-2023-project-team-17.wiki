@@ -1,42 +1,42 @@
-#10/07/2023 version_0
+# 10/07/2023 version_0
 
 **Go-class** - team 17
 
 10/07/2023, version_0 - initial document
 
-##System Architecture
-###High-level Architecture
+## System Architecture
+### High-level Architecture
 
-###MVC
+### MVC
 
-##Class Diagram & Data Models
-###front-end class diagram
+## Class Diagram & Data Models
+### front-end class diagram
 
-###DB model
+### DB model
 
-##Implementation Details
+## Implementation Details
 
-###API
+### API
 
-###External libraries
+### External libraries
 
-*android.location
-  *we can find our location by using android location library
-*android.bluetooth
-  *We intend to use iBeacon(using bluetooth) to check our location
-*com.google.android.gms.auth.api.signin
-  *We intend to use social log-in with a Google account
-*openai.ChatCompletion.create
-  *ChatGPT can answer instead of Professor in Q&A channel
+* android.location
+  * we can find our location by using android location library
+* android.bluetooth
+  * We intend to use iBeacon(using bluetooth) to check our location
+* com.google.android.gms.auth.api.signin
+  * We intend to use social log-in with a Google account
+* openai.ChatCompletion.create
+  * ChatGPT can answer instead of Professor in Q&A channel
 
-##Testing Plan
-###Unit test & Integration test
+## Testing Plan
+### Unit test & Integration test
 Testing will be performed automatically using the following frameworks: 
 For unit testing, JUnit will be used. The purpose of unit testing is to verify that separate, independent functions work correctly. 
 
 For integration testing, Espresso will be used. The purpose of integration testing is to ensure that the combination of features works well together.
 
-###User Stories for User Acceptance Test
+### User Stories for User Acceptance Test
 1. 
 '''
 As a student who often forgets to check in for attendance,
