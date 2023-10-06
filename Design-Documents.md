@@ -44,25 +44,25 @@ I can allow the application to verify and store my location during class
 so that I can obtain a record of my class participation
 ```
 2. 
-```python
+```rust
 As a student who would like to ask questions whenever, 
 I can ask a question to ChatGPT on the Q&A channel and get correction from the professor,
 so that I may get a swift and accurate answer to my questions. 
 ```
 3. 
-```python
+```rust
 As a professor who wishes to engage with students during class,
 I can utilize a chatting channel to receive questions,
 so that I can address students’ concerns in real-time
 ```
 4. 
-```python
+```rust
 As a professor who wishes to make new announcements or sudden changes,
 I can utilize a chat channel to notify at any time,
 so that students are always updated and informed promptly.
 ```
 5. 
-```python
+```rust
 As a professor who wishes to rest during my off-hours,
 I can let chatGPT answer students' questions in those hours,
 so that students may receive the answers to their questions even when I am not available.
