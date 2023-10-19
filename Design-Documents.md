@@ -3,6 +3,7 @@
 **Go-class** - team 17
 
 10/07/2023, version_0 - initial document
+10/19/2023, version_1 - update DB model and API
 
 ## System Architecture
 ### High-level Architecture
@@ -21,7 +22,24 @@
 ## Implementation Details
 
 ### API
-![API](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/a7e00b7d-7452-4a24-9f04-194b02680871)
+| Model | URI | GET | POST | PUT | DELETE |
+| --- | --- | --- | --- | --- | --- |
+| User | /signup |  | user signup - first time logging in with gmail<br /><br />data input: user_email, user_name, user_type |  |  |
+|  | /login |  | user login using email and get user information<br /><br />data input: user_email |  |  |
+|  | /logout |  | log out |  |  |
+|  | /users/:id | gets user name and user type<br /><br />data input: user_id |  | edit user name and user type<br /><br />data input: user_id |  |
+|  | /users/:id/classes | get user’s classes<br /><br />data input: user_id, user_type |  |  |  |
+|  | users/attendance/:date | get all student’s attendance in specific date<br /><br />data input: attendance_date, professor_id |  |  |  |
+|  | users/attendance | get date list<br /><br />data input: professor_id |  |  |  |
+| Class | /class/create/:user_id |  | create new class<br /><br />data input: professor_id, class_name, class_code, building_number, room_number, class_time_list |  |  |
+|  | /class/join/user_id |  | join class<br /><br />data input: class_code, class_name, user_id |  |  |
+|  | /class/:id | get specific class<br /><br />data input: class_id |  |  | delete class<br /><br />data input: class_id |
+|  | class/chat_channel/:type | get chatting channel<br /><br />data input: class_id |  |  |  |
+|  | class/attendance/:user_id | get student’s attendance information list<br /><br />data input: student_id, class_id |  |  |  |
+| Chat channel | /chat_channel/:id | get messages list in chatting channel<br /><br />data_input: channel_id | send new message<br /><br />data input: channel_id, content, sender_id |  |  |
+|  | /chat_channel/:class_id |  |  |  |  |
+| Attendance | /attendance/:id | get attendance information<br /><br />data input: attendance_id |  | edit is_sent to sent<br /><br />data input: attendance_id | delete attendance information<br /><br />data input: attendance_id |
+|  | attendance/:user_id |  | add student’s attendance information<br /><br />data input: student_id, class_id, attendance_status, attendace_duration |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
 
 ### External libraries
 
