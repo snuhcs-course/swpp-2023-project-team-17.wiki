@@ -24,7 +24,7 @@
 | Model | URI | GET | POST | PUT | DELETE |
 | --- | --- | --- | --- | --- | --- |
 | User | /signup |  | user signup - first time logging in with gmail<br /><br />data input: user_email, user_name, user_type |  |  |
-|  | /login |  | user login using email and get user information<br /><br />data input: user_email |  |  |
+|  | /login/:email |  | user login using email and get user information<br /><br />data input: user_email |  |  |
 |  | /logout |  | log out |  |  |
 |  | /users/:id | gets user name and user type<br /><br />data input: user_id |  | edit user name and user type<br /><br />data input: user_id |  |
 |  | /users/:id/classes | get user’s classes<br /><br />data input: user_id, user_type |  |  |  |
@@ -33,8 +33,8 @@
 | Class | /class/create/:user_id |  | create new class<br /><br />data input: professor_id, class_name, class_code, building_number, room_number, class_time_list |  |  |
 |  | /class/join/user_id |  | join class<br /><br />data input: class_code, class_name, user_id |  |  |
 |  | /class/:id | get specific class<br /><br />data input: class_id |  |  | delete class<br /><br />data input: class_id |
-|  | class/chat_channel/:type | get chatting channel<br /><br />data input: class_id |  |  |  |
-|  | class/attendance/:user_id | get student’s attendance information list<br /><br />data input: student_id, class_id |  |  |  |
+|  | class/:id/chat_channel/:type | get chatting channel<br /><br />data input: class_id |  |  |  |
+|  | class/:id/attendance/:user_id | get student’s attendance information list<br /><br />data input: student_id, class_id |  |  |  |
 | Chat channel | /chat_channel/:id | get messages list in chatting channel<br /><br />data_input: channel_id | send new message<br /><br />data input: channel_id, content, sender_id |  |  |
 |  | /chat_channel/:class_id |  |  |  |  |
 | Attendance | /attendance/:id | get attendance information<br /><br />data input: attendance_id |  | edit is_sent to sent<br /><br />data input: attendance_id | delete attendance information<br /><br />data input: attendance_id |
