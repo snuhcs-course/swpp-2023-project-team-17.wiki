@@ -3,7 +3,7 @@
 **Go-class** - team 17
 
 10/07/2023, version_0 - initial document <br/>
-10/19/2023, version_1 - update DB model and API <br/>
+10/20/2023, version_1 - update DB model and API <br/>
 
 ## System Architecture
 ### High-level Architecture
