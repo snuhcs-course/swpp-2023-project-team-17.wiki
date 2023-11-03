@@ -4,6 +4,7 @@
 
 10/07/2023, version_0 - initial document <br/>
 10/20/2023, version_1 - update DB model and API <br/>
+11/03/2023, version_2 - update API <br/>
 
 ## System Architecture
 ### High-level Architecture
@@ -23,21 +24,18 @@
 ### API
 | Model | URI | GET | POST | PUT | DELETE |
 | --- | --- | --- | --- | --- | --- |
-| User | /signup |  | user signup - first time logging in with gmail, given user_email, user_name, user_type |  |  |
-|  | /login/:email |  | user login using email and get user information with user_email |  |  |
-|  | /logout |  | log out |  |  |
-|  | /users/:id | gets user name and user type with user_id |  | edit user name and user type given user_id, with user_name, user_type |  |
-|  | /users/classes | get user’s classes given user_id, user_type |  |  |  |
-|  | users/attendance/:date | get all student’s attendance given specific date, with attendance_date, professor_id |  |  |  |
-|  | users/attendance | get date list of attendances, with professor_id |  |  |  |
-| Class | /class/create |  | create new class, with professor_id, class_name, class_code, building_number, room_number, class_time |  |  |
-|  | /class/join/user_id |  | join class given user_id, with class_code, class_name |  |  |
+| User | /login/:email |  | user sign up or log in given email using google login and get user information |  |  |
+|  | /users/:id | gets user name and user type given userId |  | edit user name and user type given user_id with userName, userType |  |
+|  | /users/classes | get user’s class list with userId, userType |  |  |  |
+|  | users/attendance/:date | get all student’s attendance list given attendance_date with userId, userType |  |  |  |
+|  | users/attendance | get date list of attendances with userId |  |  |  |
+| Class | /class/create |  | create new class with className, classCode, professorId, classTime, building_number, room_number |  |  |
+|  | /class/join/user_id |  | join class given user_id, with className, classCode |  |  |
 |  | /class/:id | get specific class given class_id |  |  | delete class given class_id |
-|  | class/:id/chat_channel/:type | get chatting channel given class_id and channel_type |  |  |  |
 |  | class/:id/attendance/:user_id | get student’s attendance information list given class_id, user_id |  |  |  |
-| Chat channel | /chat_channel/:id | get messages list in chatting channel given channel_id | send new message given channel_id, with content, sender_id |  |  |
+| Chat channel | /chat_channel/:class_id/:channel_type | get message list in chatting channel given class_id, channel_type | send new message given class_id, channel_type with content, sender_id |  |  |
 | Attendance | /attendance/:id | get attendance information given attendance_id |  | edit is_sent to sent given attendance_id | delete attendance information given attendance_id |
-|  | attendance/:user_id |  | add student’s attendance information given student_id, with class_id, attendance_status, attendace_duration |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
+|  | attendance/:user_id |  | add student’s attendance information given user_id, with attendanceStatus, attendaceDuration, classId |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
 
 ### External libraries
 
