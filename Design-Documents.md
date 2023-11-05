@@ -5,6 +5,7 @@
 10/07/2023, version_0 - initial document <br/>
 10/20/2023, version_1 - update DB model and API <br/>
 11/03/2023, version_2 - update API <br/>
+11/05/2023, version_3 - add app architecture picture <br/>
 
 ## System Architecture
 ### High-level Architecture
@@ -15,6 +16,8 @@
 ## Class Diagram & Data Models
 ### front-end class diagram
 ![Class diagrams-Front-end Class Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/bdc122a2-5b93-4f8c-b6a0-38ff7ca6946e)
+![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
+
 
 ### DB model
 ![Class diagrams-DB Model drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/80565972/e49daf45-8625-4ebb-a7b3-833268d30be8)
