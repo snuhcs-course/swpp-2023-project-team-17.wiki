@@ -9,7 +9,6 @@
 
 ## System Architecture
 ### High-level Architecture
-![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
 
 ### MVC
 ![Class diagrams-MVC drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/df43e111-299a-4938-9532-ae98cc53a39c)
@@ -17,6 +16,7 @@
 ## Class Diagram & Data Models
 ### front-end class diagram
 ![Class diagrams-Front-end Class Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/bdc122a2-5b93-4f8c-b6a0-38ff7ca6946e)
+![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
 
 ### DB model
 ![Class diagrams-DB Model drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/80565972/e49daf45-8625-4ebb-a7b3-833268d30be8)
