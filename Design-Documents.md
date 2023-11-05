@@ -15,7 +15,8 @@
 
 ## Class Diagram & Data Models
 ### front-end class diagram
-![Class diagrams-Front-end Class Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/bdc122a2-5b93-4f8c-b6a0-38ff7ca6946e)
+![Class diagrams-Front-end Class Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/bdc122a2-5b93-4f8c-b6a0-38ff7ca6946e) <br/>
+
 ![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
 
 
