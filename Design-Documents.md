@@ -21,7 +21,8 @@
 ![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
 
 ### DB model
-![Class diagrams-DB Model drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/84d5bad4-7a65-4d26-b553-447572983228)
+![Class diagrams-DB Model drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/77a22744-bed3-45e3-8454-44dfeaf84dde)
+
 
 ## Implementation Details
 
@@ -37,7 +38,8 @@
 |  | /class/join/:user_id |  | join class given user_id, with className, classCode |  |  |
 |  | /class/:id | get specific class given class_id |  |  | delete class given class_id |
 |  | /class/:id/attendance/:user_id | get student’s attendance information list given class_id, user_id |  |  |  |
-| Chat channel | /chat_channel/:channel_id | get message list in chatting channel given class_id, channel_type | send new message given class_id, channel_type with content, sender_id |  |  |
+| Chat channel | /chat_channel/:class_id | get message list in chatting channel given class_id | send new message given class_id, with content, sender_id |  |  |
+| | /chat_channel/comment/:class_id | | send new comment given class_id, with content, sender_id, comment_id |  |  |
 | Attendance | /attendance/:id | get attendance information given attendance_id |  | edit is_sent to sent given attendance_id | delete attendance information given attendance_id |
 |  | /attendance/:user_id |  | add student’s attendance information given user_id, with attendanceStatus, attendaceDuration, classId |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
 
