@@ -6,7 +6,7 @@
 10/20/2023, version_1 - update DB model and API <br/>
 11/03/2023, version_2 - update API <br/>
 11/05/2023, version_3 - add app architecture picture <br/>
-11/09/2023, version_4 - update DB model and API <br/>
+11/09/2023, version_4 - update DB model, API and User story <br/>
 
 ## System Architecture
 ### High-level Architecture
@@ -64,31 +64,31 @@ For integration testing, Espresso will be used. The purpose of integration testi
 ### User Stories for User Acceptance Test
 1. 
 ```rust
-As a student who often forgets to check in for attendance,
-I can allow the application to verify and store my location during class
+As a student prone to forgetting attendance check,
+I want the app to verify and record my location during classes automatically,
 so that I can obtain a record of my class participation
 ```
 2. 
 ```rust
-As a student who would like to ask questions whenever, 
-I can ask a question to ChatGPT on the Q&A channel and get correction from the professor,
-so that I may get a swift and accurate answer to my questions. 
+As a curious and academic student, 
+I can post questions on a chat feed
+so that I can receive comments from my professor and ensure I get accurate and authoritative answers. 
 ```
 3. 
 ```rust
-As a professor who wishes to engage with students during class,
-I can utilize a chatting channel to receive questions,
-so that I can address students’ concerns in real-time
+As a professor who wishes to evaluate students’ attendances,
+I can check sent attendance list,
+So that I can quickly and accurately assess student attendance.
 ```
 4. 
 ```rust
 As a professor who wishes to make new announcements or sudden changes,
-I can utilize a chat channel to notify at any time,
-so that students are always updated and informed promptly.
+I can utilize a chat feed channel,
+So that students are always updated and informed promptly.
 ```
 5. 
 ```rust
-As a professor who wishes to rest during my off-hours,
-I can let chatGPT answer students' questions in those hours,
-so that students may receive the answers to their questions even when I am not available.
+As a professor aiming to engage with students academically,
+I can comment on the students’ chat feed, 
+so that students can receive informed responses to their questions.
 ```
