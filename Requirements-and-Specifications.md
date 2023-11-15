@@ -3,8 +3,8 @@
 
 **Go-class** - team 17
 
-10/07/2023, version_0 - initial document
-11/15/2023, version_1 - update User story and User Acceptance Criteria
+10/07/2023, version_0 - initial document <br/>
+11/15/2023, version_1 - update User story and User Acceptance Criteria <br/>
 
 ## Project Abstract
 Traditionally, class attendance was conducted by professors verbally calling out the names of students. However, recently, with the introduction of the electronic attendance system, it has now become the responsibility of students to check their own attendance. Regrettably, many students often struggle with remembering to mark their attendance in such a system.
