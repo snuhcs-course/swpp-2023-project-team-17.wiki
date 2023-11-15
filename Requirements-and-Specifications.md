@@ -1,9 +1,10 @@
 
-# 10/07/2023 version_0
+# 11/15/2023 version_1
 
 **Go-class** - team 17
 
 10/07/2023, version_0 - initial document
+11/15/2023, version_1 - update User story and User Acceptance Criteria
 
 ## Project Abstract
 Traditionally, class attendance was conducted by professors verbally calling out the names of students. However, recently, with the introduction of the electronic attendance system, it has now become the responsibility of students to check their own attendance. Regrettably, many students often struggle with remembering to mark their attendance in such a system.
@@ -84,51 +85,77 @@ The primary purpose of Go-class is to assist students who struggle with remember
 | Extensions(error scenario) | 3a. System fails to save the unavailable times set by the professor<br>&nbsp;&nbsp;3a.1. Professor tries setting the time again after some time or checks the internet connection<br>3b. System fails to connect to the ChatGPT server when trying to activate it<br>&nbsp;&nbsp;3b.1. Professor receives an error notification<br>&nbsp;&nbsp;3b.2. Professor may try again later<br>3c. Time zone is not applied correctly, leading to ChatGPT activating at wrong times<br>&nbsp;&nbsp;3c.1. Professor readjusts the time settings or selects the appropriate time zone |
 | Variations(alternative scenarios) | 3. Professor sets a recurrent unavailability schedule (e.g., every Monday from 2 pm to 4 pm)<br>3. Instead of specific times, professor sets up ChatGPT based on conditions like "when I am in a meeting" linked with their calendar<br>3. Professor receives a summary or notification of all the questions answered by ChatGPT during their unavailability<br>3. Professor can set specialized responses or FAQ for ChatGpt to use, based on the course material |
 ### User Stories
-1. **As a** student who often forgets to check in for attendance,  
-**I can** allow the application to verify and store my location during class  
-**so that** I can obtain a record of my class participation
-
-2. **As a** student who would like to ask questions whenever,  
-**I can** ask a question to ChatGPT on the Q&A channel and get correction from the professor,  
-**so that** I may get a swift and accurate answer to my questions. 
-
-3. **As a** professor who wishes to engage with students during class,  
-**I can** utilize a chatting channel to receive questions,  
-**so that** I can address students’ concerns in real-time
-
-4. **As a** professor who wishes to make new announcements or sudden changes,  
-**I can** utilize a chat channel to notify at any time,  
-**so that** students are always updated and informed promptly.
-
-5. **As a** professor who wishes to rest during my off-hours,  
-**I can let** chatGPT answer students' questions in those hours,  
-**so that** students may receive the answers to their questions even when I am not available.
+1. 
+```rust
+As a student prone to forgetting attendance check,
+I want the app to verify and record my location during classes automatically,
+so that I can obtain a record of my class participation
+```
+2. 
+```rust
+As a curious and academic student, 
+I can post questions on a chat feed
+so that I can receive comments from my professor and ensure I get accurate and authoritative answers. 
+```
+3. 
+```rust
+As a professor who wishes to evaluate students’ attendances,
+I can check sent attendance list,
+So that I can quickly and accurately assess student attendance.
+```
+4. 
+```rust
+As a professor who wishes to make new announcements or sudden changes,
+I can utilize a chat feed channel,
+So that students are always updated and informed promptly.
+```
+5. 
+```rust
+As a professor aiming to engage with students academically,
+I can comment on the students’ chat feed, 
+so that students can receive informed responses to their questions.
+```
 
 ### User Acceptance Criteria
-1. **Scenario**: Students’ location information should be recorded during class and can be sent to professor  
-**Given** I am a student attending a class that uses electronic attendance,  
-**When** I have realized that they have forgot to take the electronic attendance after class,  
-**Then** my class participation is recorded based on location information and can be sent to the professor.
+1.
+```rust
+Scenario: Automatic Attendance Verification
+Given I am a student who is enrolled in a class and using Go Class to verify my attendance, 
+When I enter the classroom during the scheduled class time, 
+Then my class participation is recorded based on location information and can be sent to the professor.
+```
 
-2. **Scenario**: Students should be able to ask a question whenever.
-**Given** I am a student attending a class and often want to ask a question,  
-**When** I would like to ask a question during the holiday,  
-**Then** I can ask a question to ChatGPT on the Q&A channel and get corrections from the professor on weekdays.
+2.
+```rust
+Scenario: Students inquiry and professor response on chat feed.
+Given I am a curious and academic student with access to a chat feed,
+When I post a question regarding the course material on the chat feed,
+Then my professor will comment with an answer or feedback to ensure I receive an accurate and authoritative response to my inquiry.
+```
 
-3. **Scenario**: Student participation should be enhanced through a Q&A session  
-**Given** that a professor is conducting a class with students and observes limited student engagement,  
-**When** the professor decides to hold a Q&A session using a chat channel,  
-**Then** the class becomes more interactive and productive, leading to increased student participation
+3.
+```rust
+Scenario : Professor evaluates students’ attendance
+Given that I am a professor who needs to assess student attendance for a class,
+When I access attendance list that has been automatically generated and sent,
+Then I should be able to quickly and accurately confirm which students were present or absent during the class
+```
 
-4. **Scenario**: Announcements should be able to be made through a chatting channel  
-**Given** that I am a professor of a university class,  
-**When** I have new announcements of sudden changes to make,  
-**Then** I can utilize a chat channel to notify the students at any time.
+4.
+```rust
+Scenario: Professor communicates announcements and changes
+Given that I am a professor who needs to disseminate new announcements or sudden changes to my students, 
+When I post this information on chat feed channel,
+Then students should be notified immediately, ensuring they are updated and informed promptly.
+```
 
-5. **Scenario**: Using ChatGPT to answer student’s questions during unavailability  
-**Given** that students have posed questions and the professor is unavailable due to a day off or personal reasons,  
-**When** the need arises for timely responses to student inquiries,  
-**Then** the professor employs ChatGPT to answer on their behalf, ensuring students receive timely responses
+5.
+```rust
+Scenario: Academic engagement through chat feed
+Given that I am professor aiming to provide academic engagement, 
+When I see a question from a student on chat feed, 
+Then I can comment with an informed response, enabling the student to receive a comprehensive answer to their question.
+```
 
 ## User Interface Requirements
 ![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/99602080-557e-4346-8906-a57b87781827)
