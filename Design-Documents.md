@@ -61,7 +61,7 @@ For unit testing, JUnit will be used. The purpose of unit testing is to verify t
 
 For integration testing, Espresso will be used. The purpose of integration testing is to ensure that the combination of features works well together.
 
-### User Stories for User Acceptance Test
+### Selected 5 User Stories for User Acceptance Test
 1. 
 ```rust
 As a student prone to forgetting attendance check,
