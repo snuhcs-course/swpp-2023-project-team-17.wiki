@@ -163,3 +163,6 @@ Then I can comment with an informed response, enabling the student to receive a 
 
 ### Login and Confirm profile
 <img width="462" alt="s1" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/ba73fa40-3556-4550-b76c-842252549380">
+
+### Create and Join Class
+<img width="635" alt="s2" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/056e79e0-b785-4856-8895-b1c0ea4771e1">
