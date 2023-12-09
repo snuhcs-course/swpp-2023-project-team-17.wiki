@@ -7,6 +7,7 @@
 11/03/2023, version_2 - update API <br/>
 11/05/2023, version_3 - add app architecture picture <br/>
 11/09/2023, version_4 - update DB model, API and User story <br/>
+11/09/2023, version_5 - update Implementation details <br/>
 
 ## System Architecture
 ### High-level Architecture
