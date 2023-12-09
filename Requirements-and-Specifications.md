@@ -166,3 +166,6 @@ Then I can comment with an informed response, enabling the student to receive a 
 
 ### Create and Join Class
 <img width="635" alt="s2" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/056e79e0-b785-4856-8895-b1c0ea4771e1">
+
+### Chat
+<img width="728" alt="s3" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/0fa792e2-87f6-4606-9bdb-024cf5576d1e">
