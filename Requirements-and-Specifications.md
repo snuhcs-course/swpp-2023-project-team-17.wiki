@@ -160,5 +160,6 @@ Then I can comment with an informed response, enabling the student to receive a 
 
 ## User Interface Requirements
 ![Wireframes](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/80ecffa5-27b2-4685-8f87-7e015e9137fa)
+
 ### Login and Confirm profile
 <img width="462" alt="s1" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/ba73fa40-3556-4550-b76c-842252549380">
