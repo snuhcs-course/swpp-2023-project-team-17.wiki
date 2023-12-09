@@ -169,3 +169,6 @@ Then I can comment with an informed response, enabling the student to receive a 
 
 ### Chat
 <img width="728" alt="s3" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/0fa792e2-87f6-4606-9bdb-024cf5576d1e">
+
+### Comment
+<img width="501" alt="s4" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/60b5b4b2-4555-4f56-b9e1-d18355214f74">
