@@ -29,19 +29,19 @@
 ### API
 | Model | URI | GET | POST | PUT | DELETE |
 | --- | --- | --- | --- | --- | --- |
-| User | /login/:email |  | user sign up or log in given email using google login and get user information |  |  |
-|  | /users/:id | gets user name and user type given userId |  | edit user name and user type given user_id with userName, userType |  |
-|  | /users/classes | get user’s class list with userId, userType |  |  |  |
-|  | /users/attendance/:date | get all student’s attendance list given attendance_date with userId, userType |  |  |  |
-|  | /users/attendance | get date list of attendances with userId |  |  |  |
-| Class | /class/create |  | create new class with className, classCode, professorId, classTime, building_number, room_number |  |  |
-|  | /class/join/:user_id |  | join class given user_id, with className, classCode |  |  |
-|  | /class/:id | get specific class given class_id |  |  | delete class given class_id |
-|  | /class/:id/attendance/:user_id | get student’s attendance information list given class_id, user_id |  |  |  |
-| Chat channel | /chat_channel/:class_id | get message list in chatting channel given class_id | send new message given class_id, with content, sender_id |  |  |
-| | /chat_channel/:class_id/comment/:id| get comment list in chatting channel given class_id, comment_id | send new comment given class_id, comment_id with content, sender_id |  |  |
-| Attendance | /attendance/:id | get attendance information given attendance_id |  | edit is_sent to sent given attendance_id | delete attendance information given attendance_id |
-|  | /attendance/:user_id |  | add student’s attendance information given user_id, with attendanceStatus, attendaceDuration, classId |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
+| User | /login/:email |  | Sign up or log in using your email with Google login and get user information |  |  |
+|  | /users/:id | Get the user name and user type using the provided user id |  | Edit the user name and user type using the provided user id |  |
+|  | /users/classes | Get the class information list for the user using the provided user id and user type |  |  |  |
+|  | /users/attendance/:date | Get the attendance information list for all students using the provided attendance date and class id |  |  |  |
+|  | /users/attendance | Get the attendance date list for the user using the provided class id |  |  |  |
+| Class | /class/create |  | Create a new class using the provided class name, class code, professor id, class time, building number, and room number |  |  |
+|  | /class/join/:user_id |  | Join the class using the provided user id, class name, and class code |  |  |
+|  | /class/:id | Get the class information using the provided class id |  |  | Delete the class information using the provided class id |
+|  | /class/:id/attendance/:user_id | Get the attendance information list for the user using the provided class id and user id |  |  |  |
+| Chat channel | /chat_channel/:class_id | Get the message information list in chat channel using the provided class id | Send a new message using the provided class id, content, and sender id | Edit the message information using the provided class id, message id, and content |  |
+| | /chat_channel/:class_id/comment/:id| Get the comment information list in chat channel using the provided class id and comment id | Send a new comment using the provided class id, comment id, content, and sender id | Edit the comment information using the provided class id, comment id, message id, and content |  |
+| Attendance | /attendance/:id | Get the attendance information using the provided attendance id |  | Edit the attendance information status to ‘sent’ using the provided attendance id | Delete the attendance information using the provided attendance id |
+|  | /attendance/:user_id |  | Add the attendance information of the user using the provided user id, class id, attendance status, attendance duration, and attendance detail |  |  |![](https://drive.google.com/file/d/10dssEug87gyJ1Z59AwbWb7PK-_7IJ0ia/view?usp=drive_link)
 
 ### External libraries
 
