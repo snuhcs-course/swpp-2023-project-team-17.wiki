@@ -172,3 +172,6 @@ Then I can comment with an informed response, enabling the student to receive a 
 
 ### Comment
 <img width="586" alt="s4" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/4f81c3f7-4a35-47eb-87bd-2348a7f65ff0">
+
+### Attendance
+<img width="606" alt="s5" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/0c39229c-0800-4158-86a9-b86566ec12f2">
