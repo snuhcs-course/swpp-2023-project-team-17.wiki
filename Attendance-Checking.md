@@ -33,3 +33,9 @@ For more accurate attendance records, attendance details determining in-class or
 ## Accuracy
 While classroom beacons attached to walls may be detected slightly outside the classroom, typically within a range of about 10 meters, employing both the beacon and the professor's BLE advertising signal for attendance checks significantly boosts accuracy. BLE signals generally do not penetrate barriers effectively, ensuring that detection happens primarily inside the classroom, where the professor's device is located. It is notable that the professor's signal is typically not detected beyond 2~3 meters from the classroom door, with the exception of areas immediately outside glass doors. This dual-signal approach ensures that attendance verification is less likely to occur in adjacent spaces such as hardware labs(310-2) or restrooms.
 
+## Testing
+### Scenario 1
+full attend to class
+![KakaoTalk_Photo_2023-12-10-21-52-50 002png](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/80c6f253-1f98-4dc3-9432-173301179813)
+![KakaoTalk_Photo_2023-12-10-21-52-49 001png](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/dddadd45-f15a-4c9b-9976-3fc0630fc302)
+
