@@ -36,6 +36,6 @@ While classroom beacons attached to walls may be detected slightly outside the c
 ## Testing
 ### Scenario 1
 full attend to class
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/80c6f253-1f98-4dc3-9432-173301179813.png width="200" height="400"/>
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/dddadd45-f15a-4c9b-9976-3fc0630fc302.png width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/80c6f253-1f98-4dc3-9432-173301179813.png" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/dddadd45-f15a-4c9b-9976-3fc0630fc302.png" width="200" height="400"/>
 
