@@ -5,7 +5,7 @@ Using Bluetooth Low Energy(BLE) signals. <br/>
 
 The existing attendance system utilizes BLE beacons, and we employ a method where, in addition to those signals, the professor's device also advertises a BLE signal. Consequently, student devices scan for both types of signals. After the class concludes, student devices compile attendance data and transmit it to the database
 
-## Detail
+## Operational Workflow
 ### step 1.
 Post-class creation by the professor, the device starts advertising a BLE signal for the designated class duration.
 
