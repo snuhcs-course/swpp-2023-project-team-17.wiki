@@ -69,16 +69,17 @@
 
 
 ### Frontend Unit Test
-![KakaoTalk_Photo_2023-12-10-16-36-29 001jpeg](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/a16cb2a8-f46e-4d71-901b-c7ab91dfbae9)
-![KakaoTalk_Photo_2023-12-10-16-36-30 002jpeg](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/b92d3bc3-b590-4fd7-9cce-f11e7b252fca)
-![KakaoTalk_Photo_2023-12-10-16-36-30 003jpeg](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/9be12b4e-db45-4907-8a85-8292372cafb1)
-![KakaoTalk_Photo_2023-12-10-16-36-31 004jpeg](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/334e9d0c-4d37-4a60-8ad4-fcf69069ab76)
+<img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/a16cb2a8-f46e-4d71-901b-c7ab91dfbae9">
+<img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/b92d3bc3-b590-4fd7-9cce-f11e7b252fca">
+<img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/9be12b4e-db45-4907-8a85-8292372cafb1">
+<img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/334e9d0c-4d37-4a60-8ad4-fcf69069ab76">
+
 
 ### Backend Unit Test
-<img width="522" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/2b9ab319-17e3-46ea-b2bd-b6a238028a72">
+<img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/2b9ab319-17e3-46ea-b2bd-b6a238028a72">
 
 ### Integration Test
-<img width="577" alt="스크린샷 2023-12-10 오후 2 45 21" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/37019ec5-d5ca-4474-ba44-408ac09f5b9d">
+<img width="800" alt="스크린샷 2023-12-10 오후 2 45 21" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/37019ec5-d5ca-4474-ba44-408ac09f5b9d">
 
 
 ### Selected 5 User Stories for User Acceptance Test
