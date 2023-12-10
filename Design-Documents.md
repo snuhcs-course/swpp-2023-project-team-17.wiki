@@ -11,7 +11,7 @@
 
 ## System Architecture
 ### High-level Architecture
-![Class diagrams-High-level Architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/f3f3ebd1-b905-4032-b65c-eb72dd020bf5)
+![Class diagrams-High-level Architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/01aa4b9b-b5cf-412c-bc62-965ae80362b9)
 
 ### MVC
 ![Class diagrams-MVC drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/df43e111-299a-4938-9532-ae98cc53a39c)
