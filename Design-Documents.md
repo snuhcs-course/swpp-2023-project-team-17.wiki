@@ -1,4 +1,4 @@
-# 10/07/2023 version_0
+# 12/10/2023, version_6
 
 **Go-class** - team 17
 
@@ -8,6 +8,7 @@
 11/05/2023, version_3 - add app architecture picture <br/>
 11/09/2023, version_4 - update DB model, API and User story <br/>
 11/09/2023, version_5 - update Implementation details <br/>
+12/10/2023, version_6 - finalize document update <br/>
 
 ## System Architecture
 ### High-level Architecture
