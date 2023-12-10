@@ -31,5 +31,5 @@ The criteria follow the current practice:
 For more accurate attendance records, attendance details determining in-class or out-of-class status are collected every minute. This data is used to provide a percentage of class time attended and to generate attendance detail charts.
 
 ## Accuracy
-While classroom beacons attached to walls may be detected slightly outside the classroom, using both the beacon and the professor's in-class BLE advertising signal for checks enhances accuracy. Typically, BLE signals do not transmit well through obstructions, ensuring that both signals are unlikely to be detected in adjacent areas like hardware labs(310-2) or restrooms, except right outside glass doors.
+While classroom beacons attached to walls may be detected slightly outside the classroom(about 5~10m out of classroom), using both the beacon and the professor's BLE advertising signal for checks enhances accuracy. Typically, BLE signals do not transmit well through obstructions, and professor's device is usually obviously located inside of classroom, ensuring that both signals are unlikely to be detected in adjacent areas like hardware labs(310-2) or restrooms, except right outside glass doors.
 
