@@ -22,7 +22,7 @@
 ![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
 
 ### DB model
-![Class diagrams-DB Model drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/77a22744-bed3-45e3-8454-44dfeaf84dde)
+![db_model](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/fff43f46-b5d3-4e00-8ec4-f0d23fdd48d0)
 
 
 ## Implementation Details
@@ -46,14 +46,10 @@
 
 ### External libraries
 
-* android.location
-  * we can find our location by using android location library
 * android.bluetooth
   * We intend to use iBeacon(using bluetooth) to check our location
 * com.google.android.gms.auth.api.signin
   * We intend to use social log-in with a Google account
-* openai.ChatCompletion.create
-  * ChatGPT can answer instead of Professor in Q&A channel
 
 ## Testing Plan
 ### Unit Test & Integration Test
@@ -69,6 +65,8 @@
 
 
 ### Frontend Unit Test
+The unit tests were conducted for all components and modules.
+
 <img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/a16cb2a8-f46e-4d71-901b-c7ab91dfbae9">
 <img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/b92d3bc3-b590-4fd7-9cce-f11e7b252fca">
 <img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/9be12b4e-db45-4907-8a85-8292372cafb1">
@@ -76,9 +74,13 @@
 
 
 ### Backend Unit Test
+Test coverage exceeding 91% in total.
+
 <img width="800" alt="스크린샷 2023-12-10 오후 4 30 25" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/2b9ab319-17e3-46ea-b2bd-b6a238028a72">
 
 ### Integration Test
+All user stories should be covered.
+
 <img width="800" alt="스크린샷 2023-12-10 오후 2 45 21" src="https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/37019ec5-d5ca-4474-ba44-408ac09f5b9d">
 
 
