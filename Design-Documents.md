@@ -17,10 +17,13 @@
 ### MVC
 ![Class diagrams-MVC drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/23235e1a-2114-4799-b137-2735000c8ecd)
 
-## Class Diagram & Data Models
+## Class Diagram & DB Model
 ### front-end class diagram
-![Class diagrams-Front-end Class Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/69378301/bdc122a2-5b93-4f8c-b6a0-38ff7ca6946e)
-![app_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/115715245/e1b6a507-33ee-4dd0-90f2-212bcb5737af)
+![Class diagrams drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/de8e1350-b61a-4e1e-9410-9ef470a911fa)
+
+
+### front-end architecture
+![Front-end architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/32ef8319-477c-4c66-9f69-5b2109331fad)
 
 ### DB model
 ![db_model](https://github.com/snuhcs-course/swpp-2023-project-team-17/assets/93501719/fff43f46-b5d3-4e00-8ec4-f0d23fdd48d0)
